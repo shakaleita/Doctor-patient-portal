@@ -2,6 +2,10 @@
 
 # بوابة الطبيب والمريض
 
+
+![مخطط آلية عمل Doctor–Patient Portal](docs/portfolio-cover.svg)
+
+
 **الحلول الرقمية 9 | مختبر هندسة البرمجيات**
 
 [النسخة الإنجليزية](README.md) · [الشفرة المصدرية](https://github.com/shakaleita/Doctor-patient-portal) · [تحميل المشروع](https://github.com/shakaleita/Doctor-patient-portal/archive/refs/heads/main.zip) · [نتائج الاختبارات](https://github.com/shakaleita/Doctor-patient-portal/actions)

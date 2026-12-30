@@ -1,5 +1,7 @@
 # Doctor–Patient Portal
 
+[العربية](README.ar.md) · English edition
+
 <!-- DS9-discovery -->
 **Doctor–patient portal in C# and .NET — source code, local demo and automated tests.**
 
